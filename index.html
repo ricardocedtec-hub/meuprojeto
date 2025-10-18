@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Gerenciador de Tarefas</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <div class="container">
+ <header>
+ <h1>Minhas Tarefas</h1>
+ </header>
+
+ <div class="input-section">
+ <input type="text" id="taskInput" placeholder="Adicione uma nova tarefa...">
+ <button id="addTaskBtn">Adicionar</button>
+ </div>
+
+ <div class="filters">
+ <button class="filter-btn active" data-filter="all">Todas</button>
+ <button class="filter-btn" data-filter="pending">Pendentes</button>
+ <button class="filter-btn" data-filter="completed">Concluídas</button>
+ </div>
+
+ <div class="task-stats">
+ <span id="taskCount">0 tarefas</span>
+ </div>
+
+ <ul id="taskList" class="task-list">
+ <!-- As tarefas serão adicionadas aqui via JavaScript -->
+ </ul>
+ </div>
+
+ <script src="script.js"></script>
+</body>
+</html>
